@@ -1,0 +1,30 @@
+<?php
+
+namespace RPG\Races;
+
+use RPG\Interfaces\RaceInterface;
+
+abstract class Race implements RaceInterface {
+    protected string $nom;
+    protected string $description;
+    protected array $bonusStats;
+    protected string $capaciteSpeciale;
+
+    public function getNom(): string {
+        return $this->nom;
+    }
+
+    public function getDescription(): string {
+        return $this->description;
+    }
+
+    public function getBonusStats(): array {
+        return $this->bonusStats;
+    }
+
+    public function getCapaciteSpeciale(): string {
+        return $this->capaciteSpeciale;
+    }
+
+    abstract public function utiliserCapacite(): string;
+}
